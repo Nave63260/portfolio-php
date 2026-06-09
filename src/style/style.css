@@ -1,0 +1,424 @@
+/*
+Kyanite - 0062ff
+
+10% shades
+-----
+0058e6
+004ecc
+0045b3
+003b99 
+003180 
+002766
+001d4d 
+001433 
+000a1a 
+
+10% tints
+-----
+1a72ff
+3381ff
+4d91ff
+66a1ff
+80b1ff
+99c0ff
+b3d0ff - TEXT AND LOGO
+cce0ff
+e6efff
+*/
+
+@font-face {
+    font-family: Pecita;
+    src: url("../fonts/Pecita.otf");
+}
+
+body {
+    margin: 0;
+    border: 0;
+    height: 100vh;
+
+    overflow: hidden;
+    
+    color: #b3d0ff;
+
+    background-image: 
+        radial-gradient(ellipse at top, #00306f, #00409d, transparent),
+        radial-gradient(ellipse at bottom, #000a1a, #001f42, #00306f)
+    ;
+}
+
+body, html {
+    overscroll-behavior: none;
+}
+
+#initials_svg, .svg {
+    opacity: 75%;
+    filter: brightness(0) saturate(100%) invert(75%) sepia(11%) saturate(1547%) hue-rotate(190deg) brightness(106%) contrast(101%);    
+    margin: 0;
+    transition-duration: .5s;
+    
+    user-select: none;
+}
+
+#initials_svg:hover {
+    filter: brightness(0) saturate(0%) invert(94%) sepia(8%) saturate(1100%) hue-rotate(3deg) brightness(107%) contrast(103%);
+}
+
+.svg {
+    height: 100px;
+
+    position: relative;
+    top: 75px;
+
+    transition-duration: .5s;
+}
+
+button {
+    width: 300px;
+    height: 70px;
+    
+    background: none;
+    
+    color: #b3d0ff;
+    border: none;
+
+    font-weight: bolder;
+}
+
+button:hover {
+    color: rgb(255, 255, 147);
+    cursor: pointer;
+
+    transition-duration: .5s;
+}
+
+#nav_bar h5, #nav_bar button {
+    font-size: 25px;
+    margin-top: auto;
+
+    opacity: 75%;
+}
+
+#title h1, #title h3 {
+    margin: 0;
+    font-family: Pecita;
+
+    user-select: none;
+}
+
+.dot {
+    color: #0062ff;
+
+    margin-bottom: auto;
+}
+
+h5 {
+    margin: 0;
+    user-select: none;
+}
+
+h1, h2, h3, h4, h5 {
+    user-select: none;
+}
+
+#title h3 {
+    letter-spacing: 10px;
+    font-size: 40px;
+}
+
+#title h1 {
+    font-size: 100px;
+}
+
+#title {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+
+    text-align: center;
+}
+
+#nav_bar {
+    position: absolute;
+    top: 35px;
+
+    width: 100vw;
+
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#projets {
+    display: flex;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: calc(33vh - 75px);
+}
+
+.projet {
+    width: calc(100vw / 4);
+    height: 500px;
+
+    margin: 20px;
+
+    background-color: #002766;
+    border: #0045b3 solid;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    
+    font-family: monospace;
+    font-size: larger;
+
+    text-align: center;
+    transition-duration: 500ms;
+}
+
+.more_text {
+    opacity: 0;
+    transition-duration: 500ms;
+    height: 100px;
+}
+
+.projet:hover { 
+    height: 650px;
+    cursor: pointer;
+    background-color: #00306f;
+
+    .more_text {
+        opacity: 100;
+    }
+    .svg {
+        top: 0;
+    }
+    h1 {
+        bottom: 0;
+    }
+}
+
+.projet, .projet:visited {
+    color: #b3d0ff;
+    text-decoration: none;
+}
+
+.link, .link:visited {
+    color: #b3d0ff;
+}
+
+.projet h1 {
+    position: relative;
+    bottom: 75px;
+
+    transition-duration: .5s;
+}
+
+p {
+    margin: 10px;
+
+    margin-left: 20px;
+    margin-right: 20px;
+
+    font-size: larger;
+}
+
+.parcours_div {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+    width: 85vw;
+}
+
+strong {
+    color: #4d91ff;
+    font-weight: bolder;
+}
+
+.inner_parcours_div {
+    display: flex;
+    flex-direction: column;
+
+    align-self: center;
+
+    text-align: center;
+
+    width: 50vw;
+
+    font-size: larger;
+}
+
+.img {
+    outline: 10px solid rgba(0, 48, 111, .5);
+    outline-offset: -10px;
+    border-radius: 10px;
+}
+
+.img:hover {
+    cursor: grab;
+}
+
+#articles {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    margin-top: 95vh;
+}
+
+#contact {
+    margin: 20px;
+
+    border-radius: 20px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: white;
+
+    padding-bottom: 20px;
+
+    background-color: rgba(255, 255, 255, .2);
+
+    height: 800px;
+    width: 35vw;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    align-items: center;
+
+    position: relative;
+    top: 60px;
+
+    font-size: larger;
+}
+
+.vertical_form_element {
+    display: flex;
+    flex-direction: column;
+
+    width: calc(35vw - 40px);
+}
+
+.horizontal_form_element {
+    display: flex;
+    justify-content: space-around;
+}
+
+.horizontal_checkbox {
+    display: flex;
+    justify-content: start;
+}
+
+.demi_vertical_form_element {
+    display: flex;
+    flex-direction: column;
+
+    width: calc(17.5vw - 30px);
+}
+
+select, .input, input[type=text], input[type=date] {
+    background-color: transparent;
+    border-left: none;
+    border-top: none;
+    border-right: none;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-bottom-color: lightgreen;
+    outline: none;
+}
+
+textarea {
+    height: fit-content;
+
+    max-height: 170px;
+    min-height: 170px;
+    min-width: calc(35vw - 50px);
+    max-width: calc(35vw - 50px);
+
+    background-color: rgba(255, 255, 255, .2);
+    border: none;
+}
+
+select:hover, input[type=date]:hover, input[type=radio]:hover {
+    cursor: pointer;
+}
+
+input, select, textarea {
+    color: white;
+    font-size: larger;
+}
+
+form h1 {
+    font-size: 45px;
+    margin-top: 0;
+}
+
+input[type=submit], input[type=reset] {
+    margin-right: 20px;
+    margin-left: 20px;
+
+    background-color: rgba(255, 255, 255, .2);
+
+    color: white;
+    border-radius: 10px;
+
+    font-size: larger;
+    font-weight: bold;
+
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+    position: relative;
+    top: 10px;
+}
+
+.about-me {
+    position: absolute;
+    top: 70vh;
+}
+
+/* Centering utilities for standalone pages (success / error) */
+.center-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding-top: 80px; /* leave space for nav bar */
+    box-sizing: border-box;
+}
+
+.centered-container {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    background: rgba(255,255,255,0.03);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.article_projet {
+    text-align: center;
+    position: relative;
+    top: 15vh;
+
+    font-size: larger;
+}
+
+.interests {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    position: relative;
+    top: 36vh;
+}
+
+.interest {
+    display: flex;
+}
