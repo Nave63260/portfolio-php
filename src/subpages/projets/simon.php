@@ -42,9 +42,10 @@
                 <p>Manipuler des listes et des séquences</p>
             </div>
 
+            <h1><a class="pnk" href="https://fr.wikipedia.org/wiki/Simon_(jeu)"><Button style="font-size: large;"><u>En savoir plus...</u></Button></a></h1>
+
         </div>
 
-        <h1><a class="pnk" href="https://fr.wikipedia.org/wiki/Simon_(jeu)"><Button style="font-size: large;"><u>En savoir plus...</u></Button></a></h1>
     </div>
 </body>
 </html>
